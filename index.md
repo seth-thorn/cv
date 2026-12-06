@@ -54,7 +54,10 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2021 — *Organised Sound* • Cambridge University Press — [Flows of Inhomogeneous Matter: Improvising an augmented violin](https://www.cambridge.org/core/journals/organised-sound/article/flows-of-inhomogeneous-matter-improvising-an-augmented-violin/474B0783E1A7463F48E256ED54144598)  
 - 2019 — *Leonardo Music Journal* • MIT Press — [A Computational System for Violin: Synthesis and Dissolution in Windowless](https://doi.org/10.1162/lmj_a_01062)
 
-# VII. Refereed Conference Publications (Long Papers)
+# VII. Book Chapters
+- 2027 (forthcoming) — *Handbook of Slow, Organic and AI-Free Research* (P. Vannini, Ed.) • Routledge — Glitching, Circuit Bending, Arrhythmia, and ‘Data Interactions’ • M. Koro, S. Thorn & C. Reutlinger
+
+# VIII. Refereed Conference Publications (Long Papers)
 - 2026 — ICLS — [From Frustration to Creativity: Exploring how Neurodiversity Affirming Learning Contexts Transform Uncertainty into Strengths](https://www.researchgate.net/publication/410953833_From_Frustration_to_Creativity_Exploring_how_Neurodiversity_Affirming_Learning_Contexts_Transform_Uncertainty_into_Strengths) • B. Akinbadewa, C. Reutlinger, A. M. Vasquez & S. Thorn (PI) — NSF EAGER #2432637
 - 2025 — NIME — [Towards Neurodiverse Sensemaking: Pluralizing Agency in Wearable Music and Participatory Workshopping](https://nime.org/proceedings/2025/nime2025_30.pdf) • S. Thorn, A. Vasquez, C. Reutlinger, M. Pivovarova & M. Koro — *Highly Commended Paper (Best Paper Awards)*
 - 2025 — ICMC 50th Anniversary, Boston MA — [Coding Modular with Max/Gen: A Eurorack System for Violin Improvisation](https://www.researchgate.net/publication/391769871_Coding_Modular_with_MaxGen_A_Eurorack_System_for_Violin_Improvisation)  
@@ -64,7 +67,7 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2019 — ICMC — [A Haptic-Feedback Shoulder Rest for the Hybrid Violin](https://www.academia.edu/43534430/A_Haptic_Feedback_Shoulder_Rest_for_the_Hybrid_Violin) • S. Thorn & B. Lahey  
 - 2018 — NIME — [Alto.glove: New Techniques for Augmented Violin](https://doi.org/10.5281/zenodo.1302603)  
 
-# VIII. Refereed Conference Publications (Short Papers / Posters / Extended Abstracts)
+# IX. Refereed Conference Publications (Short Papers / Posters / Extended Abstracts)
 - 2025 — NIME (Music Track), Canberra, Australia — [Diffractive Constellations: A Modular System for Acoustic Violin Programmed in Max/Gen](http://nime.org/proceedings/2025/nime2025_music_9.pdf) • S. Thorn (Remote Performance)
 - 2025 — ACM Creativity & Cognition (Arts Track, Virtual / London) — [Diffractive Constellations: Activating Human-Machine Co-Creation in Violin Performance through Embedded Modular Coding](https://doi.org/10.1145/3698061.3726942)  
 - 2022 — IEEE RESPECT — Co-Design of Wearable Music Curriculum for Transversal Neurodiverse Computational Thinking • S. Thorn, T. Wells, A. Vasquez, D. Amiot, M. Koro & X.W. Sha  
@@ -74,20 +77,20 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2019 — ACM Creativity & Cognition — [Signal Processing as Practice: Trial-and-Error Revision of the Sensorimotor Dynamics of a Hybrid Violin](https://doi.org/10.1145/3325480.3326551)  
 - 2019 — ACM Tangible, Embodied and Embedded Interactions — [Transference: A Hybrid Computational System for Improvised Violin Performance](https://www.researchgate.net/publication/331799598_Transference_A_Hybrid_Computational_System_for_Improvised_Violin_Performance)  
 
-# IX. Refereed Workshops  
+# X. Refereed Workshops  
 - 2019 — ACM Tangible, Embodied, and Embedded Interactions — [Composing Ecosystemically in Responsive Environments with Gestural Media, Objects, and Textures](https://doi.org/10.1145/3294109.3295660) • B. Mechtley, T. Ingalls, L. Hayes, J. Stein, G. Johnson, B. Lahey, J. Rajko, S. Thorn, E. Vasquez, C. Rawls, P. Weisman, A. Kidane & X.W. Sha
 - 2019 — ACM Movement & Computing — [Co-constructing Events in Responsive Environments](https://www.academia.edu/72508098/Co_constructing_Events_in_Responsive_Environments_Co_constructing_Events_in_Responsive_Environments) • X.W. Sha, J. MacCallum, T. Nacarrato, T. Ingalls, G. Johnson, L. Hayes, E. Vasquez, C. Rawls, C. Ziegler, P. Weisman, S. Thorn, A. Kidane & B. Mechtley
 
-# X. Refereed Panels and Roundtables
+# XI. Refereed Panels and Roundtables
 - 2026 — AERA Annual Meeting, Los Angeles, CA — Neurodiverse Spacetimemattering: Methodological Examples • C. Reutlinger, M. Koro, S. Thorn, M. Pivovarova, A. Vasquez & O. Herneddo *(Roundtable)*
 - 2026 — AERA Annual Meeting, Los Angeles, CA — Neurodivergent-affirmative teaching practices in the context of STEAM and beyond • C. Reutlinger, M. Pivovarova, M. Koro, S. Thorn, A. Vasquez, R. Stenson & D. Ripps *(Roundtable)*
 - 2023 — CUNY Neurodiversity Conference — [Neurodiversity as a Baseline in STEM Education Research](https://neurodiversitycenter.org/wp-content/uploads/cuny-neurodiversity-conference-2023-slides.pdf) • M. Koro, S. Thorn, D. Amiot, C. Arcos & A. Vasquez
 - 2022 — IEEE RESPECT (Panel) — [Partnerships Built for Equity: Neurodivergent Learners and the Use of CT](https://respect2022.stcbp.org/attendees/accepted-submissions/) • M. Koro, T. Wells, S. Thorn, D. Amiot, A. Vasquez & X.W. Sha
 
-# XI. Commissioned Translations  
+# XII. Commissioned Translations  
 - 2014 — *Qui Parle* (UC Berkeley) — Christoph Menke, [*The Aesthetic Possibility of the Work of Art*](https://read.dukeupress.edu/qui-parle/article-abstract/23/1/239/10275/The-Aesthetic-Possibility-of-the-Work-of-Art) ([JSTOR link](https://www.jstor.org/stable/10.5250/quiparle.23.1.0239))
 
-# XII. Awards & Recognition
+# XIII. Awards & Recognition
 - 2025 — NIME (New Interfaces for Musical Expression) — *Highly Commended Paper Award*  
   — “Towards Neurodiverse Sensemaking: Pluralizing Agency in Wearable Music and Participatory Workshopping” • S. Thorn, A. Vasquez, C. Reutlinger, M. Pivovarova & M. Koro
 - 2024 — Inaugural Teaching Innovation Award (Peer-Selected), School of Arts, Media and Engineering, ASU  
@@ -97,11 +100,11 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2018 — Matera Intermedia Festival, Finalist  
 - 2018 — Guthman Musical Instrument Competition, Finalist  
 
-# XIII. Residencies
+# XIV. Residencies
 - 2018 — Hewnoaks Artist Colony  
 - 2017 — iPark Foundation, East Haddam, Connecticut  
 
-# XIV. Selected Invited Talks and Presentations
+# XV. Selected Invited Talks and Presentations
 - 2024 — Fulton Engineering Lab to Launch ASU • Tech Startup Pitch (Matter Squared LLC)  
 - 2023 — New Economy Initiative ASU: Human Performance • Tech Startup Pitch (Matter Squared LLC)  
 - 2022 — Metaware Seminar Series (ASU Fashion, MIT Media Lab, NTU) — Wearable Music and Transacoustic Violins  
@@ -111,7 +114,7 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2018 — Digital Culture Speaker Series, ASU • Artist Talk  
 - 2018 — SPLICE Festival, WMU Kalamazoo • Artist Talk  
 
-# XV. Selected Performances
+# XVI. Selected Performances
 - 2025 — NIME, Canberra + Virtual, [Diffractive Constellations: A Modular System for Acoustic Violin
 Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_preprint_79.pdf)
 - 2025 — ACM Creativity & Cognition, London + Virtual  
@@ -127,7 +130,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2018 — NIME • Blacksburg  
 - 2018 — SPLICE Festival • WMU, Kalamazoo  
 
-# XVI. Media / Press / Reviews
+# XVII. Media / Press / Reviews
 
 ## Albums
 - 2025 — *A Curious Doubling of Terms* (Audiobulb Records, UK)
@@ -207,14 +210,14 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 ## Books / Scholarly References
 - 2020 — *The Art of Digital Orchestration* — Taylor & Francis
 
-# XVII. Program Committees
+# XVIII. Program Committees
 - 2026 - Program Committee Member, ICMC (International Computer Music Conference)
 - 2026 — Program Committee Member, IEEE IS2 (International Symposium on the Internet of Sounds)  
 - 2025 — Program Committee Member, IEEE IS2 (International Symposium on the Internet of Sounds)  
 - 2024 — Program Committee Member, IEEE IS2 (recognized as IEEE conf in 2024)  
 - 2023 — Program Committee Member, IS2  
 
-# XVIII. Academic Service (Internal)
+# XIX. Academic Service (Internal)
 - 2024 – present — ASU Herberger Institute Graduate Curriculum Committee  
 - 2023 – present — Edson E+I Unit Entrepreneurship Liaison  
   - Represented the School of Music, Dance and Theatre in cross-disciplinary entrepreneurship initiatives, including [Donuts and Entrepreneurship](https://entrepreneurship.asu.edu/events/2024/04/donuts-and-entrepreneurship/) (Apr 26, 2024)  
@@ -226,7 +229,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2019 — Digital Culture Summer Institute (Course Development & Teaching)  
 - 2018 — Digital Culture Summer Institute (Course Development & Teaching)  
 
-# XIX. Paper and Grant Reviewer
+# XX. Paper and Grant Reviewer
 - 2026 — *Frontiers in Psychology*, Theoretical and Philosophical Psychology section — Frontiers
 - 2026 - *Journal of New Music Research* — Taylor & Francis
 - 2026 — NIME (New Interfaces for Musical Expression)
@@ -242,7 +245,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2023 — Einstein Foundation — *Berlin*  
 - 2022 — ACM MOCO 2023 Papers Track — *Movement and Computing Conference* (ACM)
 
-# XX. Teaching
+# XXI. Teaching
 ## New & Redeveloped Courses
 - Wearable Music (2021–present) — Upper-level undergraduate  
 - Computational Thinking for Media Arts and Sciences (2020–present) — Lower-level undergraduate  
@@ -256,7 +259,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2018 – 2019 — Composing and Performing for Hybrid Ensembles (Upper-level undergraduate)  
 - 2019 – 2020 — Digital Culture Capstone I & II (Upper-level undergraduate)  
 
-# XXI. Student Mentorship
+# XXII. Student Mentorship
 - 2025 — Faculty Advisor, Biosynth Co. (Ben Chatfield, Brodie Sheridan) — First Prize ($15,000 non-dilutive investment), ASU Venture Devils Fall 2025 Competition
 - 2025 — Honors Thesis Director: Kylie Stenke (Computer Science)
 - 2024 — PhD Chair: Shomit Barura  
