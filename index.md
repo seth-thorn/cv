@@ -28,6 +28,7 @@ title: "Seth D. Thorn — Curriculum Vitae"
 - 2022 – present — Founder, Matter Squared LLC
 
 # Funding
+- 2026 — NSF AISL Supplement, Presidential Super Intelligence Challenge (PI), $59,082 — Glitch’n AI: Youth-Built Neuromorphic Circuits with the Glitch’n Neuron • supplement to [award 2432637](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)
 - 2026 — Qualcomm Foundation (PI), $6,650 — Glitch'n
 - 2025 — ASU HIRBI Research Investment (PI), $8,000 — Glitch’n AI: From Musical Glitches to Hands-on Neural Computation for AI Literacy
 - 2024 — NSF AISL EAGER (PI 35%), $296,239 — [Youth-Led Community Learning: Enhancing Semiconductor Engagement through Musical Circuit Bending](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)  
