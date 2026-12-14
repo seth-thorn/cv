@@ -44,11 +44,11 @@ title: "Seth D. Thorn — Curriculum Vitae"
 - 2019 — ASU HIRBI Grant (PI), $4,500 — Real-time Computational Photographic Analysis of the Violin  
 
 # Awarded and Pending Patents
-- 2026 — Allowed U.S. Patent — *Acoustic Augmentation of Musical Instruments with an End-Pin* (Appl. No. 18/534,406; Publication No. US20240257788A1)  
+- 2026 — Allowed U.S. Patent — [*Acoustic Augmentation of Musical Instruments with an End-Pin*](https://patents.justia.com/patent/20240257788) (Appl. No. 18/534,406; Publication No. US20240257788A1)  
 Inventor: Seth D. Thorn • Filed Dec 8, 2023 • Notice of Allowance Aug 3, 2026 • Assignee: Arizona Board of Regents on behalf of Arizona State University
-- 2024 — U.S. Patent Application — *Active Violin Shoulder Rests* (Publication No. US20240414461A1)  
+- 2024 — U.S. Patent Application — [*Active Violin Shoulder Rests*](https://patents.justia.com/patent/20240414461) (Publication No. US20240414461A1)  
 Inventor: Seth D. Thorn et al. • Filed Aug 19, 2024 • Published Dec 12, 2024 • Assignee: Arizona Board of Regents on behalf of Arizona State University
-- 2022 — Issued U.S. Patent — *Shoulder Rest with Haptic Feedback* (U.S. Patent No. 11,508,342 B2)  
+- 2022 — Issued U.S. Patent — [*Shoulder Rest with Haptic Feedback*](https://patents.justia.com/patent/11508342) (U.S. Patent No. 11,508,342 B2)  
 Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assignee: Arizona Board of Regents on behalf of Arizona State University
 
 # Refereed Journal Articles
@@ -74,10 +74,10 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 # Refereed Conference Publications (Short Papers / Posters / Extended Abstracts)
 - 2025 — NIME (Music Track), Canberra, Australia — [Diffractive Constellations: A Modular System for Acoustic Violin Programmed in Max/Gen](http://nime.org/proceedings/2025/nime2025_music_9.pdf) • S. Thorn (Remote Performance)
 - 2025 — ACM Creativity & Cognition (Arts Track, Virtual / London) — [Diffractive Constellations: Activating Human-Machine Co-Creation in Violin Performance through Embedded Modular Coding](https://doi.org/10.1145/3698061.3726942)  
-- 2022 — IEEE RESPECT (Conference on Research in Equitable and Sustained Participation in Engineering, Computing, and Technology) — Co-Design of Wearable Music Curriculum for Transversal Neurodiverse Computational Thinking • S. Thorn, T. Wells, A. Vasquez, D. Amiot, M. Koro & X.W. Sha  
+- 2022 — IEEE RESPECT (Conference on Research in Equitable and Sustained Participation in Engineering, Computing, and Technology) — [Co-Design of Wearable Music Curriculum for Transversal Neurodiverse Computational Thinking](https://par.nsf.gov/biblio/10356706) • S. Thorn, T. Wells, A. Vasquez, D. Amiot, M. Koro & X.W. Sha  
 - 2021 — ACM Audio Mostly (*Best Poster Award*) — [Telematic Wearable Music: Remote Ensembles and Inclusive Embodied Education](https://www.researchgate.net/publication/353526127_Telematic_Wearable_Music_Remote_Ensembles_and_Inclusive_Embodied_Education)  
-- 2021 — XCOAX — Machinic Intersection: Not—Yet—Chaconne  
-- 2020 — ACM Movement & Computing — Hybrid Violin Performance: Model-Free, Abductive Experiment  
+- 2021 — XCOAX — [Machinic Intersection: Not—Yet—Chaconne](https://2021.xcoax.org/sdt/)  
+- 2020 — ACM Movement & Computing — [Hybrid Violin Performance: Model-Free, Abductive Experiment](https://doi.org/10.1145/3401956.3404251)  
 - 2019 — ACM Creativity & Cognition — [Signal Processing as Practice: Trial-and-Error Revision of the Sensorimotor Dynamics of a Hybrid Violin](https://doi.org/10.1145/3325480.3326551)  
 - 2019 — ACM Tangible, Embodied and Embedded Interactions — [Transference: A Hybrid Computational System for Improvised Violin Performance](https://www.researchgate.net/publication/331799598_Transference_A_Hybrid_Computational_System_for_Improvised_Violin_Performance)  
 
@@ -86,8 +86,8 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2019 — ACM Movement & Computing — [Co-constructing Events in Responsive Environments](https://www.academia.edu/72508098/Co_constructing_Events_in_Responsive_Environments_Co_constructing_Events_in_Responsive_Environments) • X.W. Sha, J. MacCallum, T. Nacarrato, T. Ingalls, G. Johnson, L. Hayes, E. Vasquez, C. Rawls, C. Ziegler, P. Weisman, S. Thorn, A. Kidane & B. Mechtley
 
 # Refereed Panels and Roundtables
-- 2026 — AERA (American Educational Research Association) Annual Meeting, Los Angeles, CA — Neurodiverse Spacetimemattering: Methodological Examples • C. Reutlinger, M. Koro, S. Thorn, M. Pivovarova, A. Vasquez & O. Herneddo *(Roundtable)*
-- 2026 — AERA Annual Meeting, Los Angeles, CA — Neurodivergent-affirmative teaching practices in the context of STEAM and beyond • C. Reutlinger, M. Pivovarova, M. Koro, S. Thorn, A. Vasquez, R. Stenson & D. Ripps *(Roundtable)*
+- 2026 — AERA (American Educational Research Association) Annual Meeting, Los Angeles, CA — [Neurodiverse Spacetimemattering: Methodological Examples](https://convention2.allacademic.com/one/aera/aera26/online_program_direct_link/view_paper/2268558/) • C. Reutlinger, M. Koro, S. Thorn, M. Pivovarova, A. Vasquez & O. Herneddo *(Roundtable)*
+- 2026 — AERA Annual Meeting, Los Angeles, CA — [Neurodivergent-affirmative teaching practices in the context of STEAM and beyond](https://convention2.allacademic.com/one/aera/aera26/online_program_direct_link/view_paper/2277123/) • C. Reutlinger, M. Pivovarova, M. Koro, S. Thorn, A. Vasquez, R. Stenson & D. Ripps *(Roundtable)*
 - 2023 — CUNY Neurodiversity Conference — [Neurodiversity as a Baseline in STEM Education Research](https://neurodiversitycenter.org/wp-content/uploads/cuny-neurodiversity-conference-2023-slides.pdf) • M. Koro, S. Thorn, D. Amiot, C. Arcos & A. Vasquez
 - 2022 — IEEE RESPECT (Panel) — [Partnerships Built for Equity: Neurodivergent Learners and the Use of CT](https://respect2022.stcbp.org/attendees/accepted-submissions/) • M. Koro, T. Wells, S. Thorn, D. Amiot, A. Vasquez & X.W. Sha
 
@@ -98,9 +98,9 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2025 — NIME — *Highly Commended Paper Award*  
   — “Towards Neurodiverse Sensemaking: Pluralizing Agency in Wearable Music and Participatory Workshopping” • S. Thorn, A. Vasquez, C. Reutlinger, M. Pivovarova & M. Koro
 - 2024 — Inaugural Teaching Innovation Award (Peer-Selected), School of Arts, Media and Engineering, ASU  
-- 2023 — Guthman Musical Instrument Competition, Finalist  
+- 2023 — [Guthman Musical Instrument Competition, Finalist](https://guthman.gatech.edu/2023-finalists) — Active Shoulder Rests (ASRs) for Violin  
 - 2021 — ACM Audio Mostly, Best Poster Award  
-- 2020 — ISMIR (International Society for Music Information Retrieval) First Prize (Music Performance Category)  
+- 2020 — ISMIR (International Society for Music Information Retrieval) [First Prize (Music Performance Category)](https://ismir2020.ismir.net/awards/)  
 - 2018 — Matera Intermedia Festival, Finalist  
 - 2018 — Guthman Musical Instrument Competition, Finalist  
 
@@ -124,7 +124,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2025 — ACM Creativity & Cognition, London + Virtual  
 - 2025 — Society for Electroacoustic Music in the United States (Listening Space Performance), Bloomington — Modular System for Acoustic Violin and Live Improvisation  
 - 2021 — xCoax • Graz (Virtual)  
-- 2020 — ISMIR • Montreal (Virtual)  
+- 2020 — ISMIR • Montreal (Virtual) • [A Room with Chaconne (Bach)](https://program.ismir2020.net/music_389.html)  
 - 2020 — ACM Movement & Computing • Jersey City (Virtual)  
 - 2019 — ACM Movement & Computing • Tempe  
 - 2019 — ICMC + NYC Electroacoustic Music Festival  
@@ -137,7 +137,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 # Media / Press / Reviews
 
 ## Albums
-- 2025 — *A Curious Doubling of Terms* (Audiobulb Records, UK)
+- 2025 — [*A Curious Doubling of Terms*](https://ab-seththorn.bandcamp.com/album/a-curious-doubling-of-terms) (Audiobulb Records, UK)
 
 ### Chart Features
 - “Metaphysics” charted by AFTERLIFE — Juno Download  
