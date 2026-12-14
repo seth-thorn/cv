@@ -53,7 +53,7 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 
 # Refereed Journal Articles
 - 2026 — *Computer Science Education* • Taylor & Francis — [Neurodiverse spacetimemattering in a summer camp among neurodivergent youth: a mixed-methods study](https://doi.org/10.1080/08993408.2026.2728966) • C. Reutlinger, M. Koro, M. Pivovarova, A. Vasquez, O. Herneddo & S. Thorn
-- 2026 — *Possibility Studies and Society* — Topological Mappings of Neurodiverse Learning Space and Flows • M. Koro, C. Reutlinger, A. Vasquez, S. Thorn & M. Pivovarova
+- 2026 — *Possibility Studies and Society* — [Topological Mappings of Neurodiverse Learning Space and Flows](https://journals.sagepub.com/doi/abs/10.1177/27538699261430884) • M. Koro, C. Reutlinger, A. Vasquez, S. Thorn & M. Pivovarova
 - 2022 — *Wearable Technologies* • Cambridge University Press — [Collectively Playable Wearable Music: Practice-situated approaches to participatory relational inquiry](https://doi.org/10.1017/wtc.2021.19) • S. D. Thorn & H. L. Willcox 
 - 2021 — *Organised Sound* • Cambridge University Press — [Flows of Inhomogeneous Matter: Improvising an augmented violin](https://www.cambridge.org/core/journals/organised-sound/article/flows-of-inhomogeneous-matter-improvising-an-augmented-violin/474B0783E1A7463F48E256ED54144598)  
 - 2019 — *Leonardo Music Journal* • MIT Press — [A Computational System for Violin: Synthesis and Dissolution in Windowless](https://doi.org/10.1162/lmj_a_01062)
