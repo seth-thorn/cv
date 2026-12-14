@@ -24,14 +24,14 @@ Each push to `main` triggers this workflow:
 Because of this, you only ever need to edit one file:
 
 - `index.md` — the master CV source in Markdown  
-- Supporting CSS or layout tweaks live in `assets/` or `_layouts/cv.html`
+- The look comes from the website's stylesheet (seththorn.net/style.css); CV-only additions live in `_includes/cv.css`
 
 ---
 
 ## Editing Instructions
 
 - Update **only** `index.md` when you change appointments, publications, etc.  
-- Create / edit CSS under `assets/css/print.css` or override in `_layouts/cv.html` for styling.  
+- To change the design, change the website's stylesheet; the CV follows it.  
 - If you ever tweak the layout/design, do so in `_layouts/cv.html` — the PDF render mirrors that HTML.
 
 To trigger a rebuild:

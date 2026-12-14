@@ -1,0 +1,30 @@
+/* CV-only additions. Colors, type and spacing come from seththorn.net/style.css,
+   so change the website's stylesheet to change the look of both. */
+.cv-pdf{margin-top:2px}
+.cv-name{display:none}
+.cv-content h1{margin:64px 0 16px;padding-top:16px;border-top:1px solid currentColor}
+.cv-content h2{margin:32px 0 8px}
+.cv-content h3{font:inherit;margin:20px 0 4px}
+.cv-content strong{font-weight:600}
+.cv-content li{margin-top:12px}
+.cv-content li p{margin:0}
+.cv-content li:empty{display:none}
+.cv-content li ul{margin-top:2px;padding-left:18px}
+.cv-content li ul li{margin-top:0}
+.cv-content table{border-collapse:collapse;width:100%;margin-top:16px}
+.cv-content th,.cv-content td{border-bottom:1px solid currentColor;padding:6px 4px;text-align:left;vertical-align:top}
+.cv-updated{margin-top:64px;font-size:13px}
+
+/* PDF: black on white, no site header */
+@media print{
+ html,body{background:#fff;color:#000}
+ body{padding:0;font-size:10.5pt;line-height:1.5}
+ body>header,.cv-pdf{display:none}
+ .cv-name{display:inline}
+ main,main.cv{margin:0;max-width:none}
+ a{text-decoration:none}
+ .cv-content h1{margin-top:24px;break-after:avoid-page}
+ h1,h2,h3{break-after:avoid}
+ li{break-inside:avoid}
+ @page{margin:0.6in 0.6in 0.7in}
+}
