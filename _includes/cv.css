@@ -1,30 +1,51 @@
-/* CV-only additions. Colors, type and spacing come from seththorn.net/style.css,
+/* CV-only layout. Colors, type and spacing come from seththorn.net/style.css,
    so change the website's stylesheet to change the look of both. */
-.cv-pdf{margin-top:2px}
-.cv-name{display:none}
-.cv-content h1{margin:64px 0 16px;padding-top:16px;border-top:1px solid currentColor}
-.cv-content h2{margin:32px 0 8px}
-.cv-content h3{font:inherit;margin:20px 0 4px}
+.cv-print-title{display:none}
+.cv-sec{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:48px;margin-bottom:80px}
+.cv-title{grid-column:1;justify-self:end;text-align:right;max-width:240px;padding-top:17px}
+.cv-body{grid-column:2;width:576px;border-top:1px solid currentColor;padding-top:16px}
+.cv-body>h2,.cv-body>h3,.cv-body>p{margin-left:136px}
+.cv-body>h2{margin-top:40px}
+.cv-body>h3{font:inherit;margin-top:24px}
+.cv-body>h2:first-child,.cv-body>h3:first-child{margin-top:0}
+.cv-body>ul{margin-bottom:8px}
+.cv-body>h2+ul,.cv-body>h3+ul{margin-top:8px}
+.cv-body>ul>li{display:grid;grid-template-columns:112px 440px;column-gap:24px}
+.cv-body>ul>li+li{margin-top:12px}
+.cv-year{font-size:13px;padding-top:2px}
+.cv-item ul{padding-left:18px}
 .cv-content strong{font-weight:600}
-.cv-content li{margin-top:12px}
-.cv-content li p{margin:0}
-.cv-content li:empty{display:none}
-.cv-content li ul{margin-top:2px;padding-left:18px}
-.cv-content li ul li{margin-top:0}
-.cv-content table{border-collapse:collapse;width:100%;margin-top:16px}
+.cv-content table{border-collapse:collapse;width:100%}
 .cv-content th,.cv-content td{border-bottom:1px solid currentColor;padding:6px 4px;text-align:left;vertical-align:top}
-.cv-updated{margin-top:64px;font-size:13px}
+.cv-updated{margin-top:64px;font-size:13px;text-align:center}
+@media (max-width:1100px){
+ .cv-sec{grid-template-columns:minmax(0,1fr);max-width:576px;margin:0 auto 64px}
+ .cv-title{grid-column:1;justify-self:start;text-align:left;max-width:none;padding:0 0 12px}
+ .cv-body{grid-column:1;width:auto}
+}
+@media (max-width:700px){
+ .cv-body>h2,.cv-body>h3,.cv-body>p{margin-left:0}
+ .cv-body>ul>li{grid-template-columns:minmax(0,1fr)}
+ .cv-year{display:block}
+ .cv-year:empty{display:none}
+}
 
-/* PDF: black on white, no site header */
+/* PDF: black on white, no site header, title above each section */
 @media print{
  html,body{background:#fff;color:#000}
  body{padding:0;font-size:10.5pt;line-height:1.5}
- body>header,.cv-pdf{display:none}
- .cv-name{display:inline}
- main,main.cv{margin:0;max-width:none}
+ body>header{display:none}
+ main,main.wide,main.cv{margin:0;max-width:none}
  a{text-decoration:none}
- .cv-content h1{margin-top:24px;break-after:avoid-page}
+ .cv-print-title{display:block;margin-bottom:12px}
+ .cv-sec{display:block;margin:0 0 20px}
+ .cv-title{text-align:left;max-width:none;padding:0 0 4px;break-after:avoid}
+ .cv-body{width:auto;padding-top:8px}
+ .cv-body>h2,.cv-body>h3,.cv-body>p{margin-left:1.2in}
+ .cv-body>ul>li{grid-template-columns:1.05in 1fr;column-gap:0.15in;break-inside:avoid}
+ .cv-body>ul>li+li{margin-top:5px}
+ .cv-year{font-size:9.5pt;padding-top:0}
  h1,h2,h3{break-after:avoid}
- li{break-inside:avoid}
+ .cv-updated{text-align:left;margin-top:24px}
  @page{margin:0.6in 0.6in 0.7in}
 }
