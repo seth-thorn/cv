@@ -2,8 +2,8 @@
    so change the website's stylesheet to change the look of both. */
 .cv-print-title{display:none}
 .cv-sec{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:48px;margin-bottom:80px}
-.cv-title{grid-column:1;justify-self:end;text-align:right;max-width:240px;padding-top:17px}
-.cv-body{grid-column:2;width:576px;border-top:1px solid currentColor;padding-top:16px}
+.cv-title{grid-column:1;justify-self:end;text-align:right;max-width:240px}
+.cv-body{grid-column:2;width:576px}
 .cv-body>h2,.cv-body>h3,.cv-body>p{margin-left:136px}
 .cv-body>h2{margin-top:40px}
 .cv-body>h3{font:inherit;margin-top:24px}
@@ -40,7 +40,7 @@
  .cv-print-title{display:block;margin-bottom:12px}
  .cv-sec{display:block;margin:0 0 20px}
  .cv-title{text-align:left;max-width:none;padding:0 0 4px;break-after:avoid}
- .cv-body{width:auto;padding-top:8px}
+ .cv-body{width:auto}
  .cv-body>h2,.cv-body>h3,.cv-body>p{margin-left:1.2in}
  .cv-body>ul>li{grid-template-columns:1.05in 1fr;column-gap:0.15in;break-inside:avoid}
  .cv-body>ul>li+li{margin-top:5px}
