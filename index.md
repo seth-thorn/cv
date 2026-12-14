@@ -48,7 +48,7 @@ title: "Seth D. Thorn — Curriculum Vitae"
 Inventor: Seth D. Thorn • Filed Dec 8, 2023 • Notice of Allowance Aug 3, 2026 • Assignee: Arizona Board of Regents on behalf of Arizona State University
 - 2024 — U.S. Patent Application — [*Active Violin Shoulder Rests*](https://patents.justia.com/patent/20240414461) (Publication No. US20240414461A1)  
 Inventor: Seth D. Thorn et al. • Filed Aug 19, 2024 • Published Dec 12, 2024 • Assignee: Arizona Board of Regents on behalf of Arizona State University
-- 2022 — Issued U.S. Patent — [*Shoulder Rest with Haptic Feedback*](https://patents.justia.com/patent/11508342) (U.S. Patent No. 11,508,342 B2)  
+- 2022 — Issued U.S. Patent — [*Shoulder Rest with Haptic Feedback*](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11508342) (U.S. Patent No. 11,508,342 B2)  
 Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assignee: Arizona Board of Regents on behalf of Arizona State University
 
 # Refereed Journal Articles
