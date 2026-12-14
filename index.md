@@ -12,8 +12,8 @@ title: "Seth D. Thorn — Curriculum Vitae"
 -->
 
 # Academic Appointments
-- 2025 – present — Assistant Professor, Interactive Media • The GAME School, ASU  
-- 2021 – 2024 — Clinical Assistant Professor, Media Computing • AME, ASU  
+- 2025 – present — Assistant Professor, Interactive Media • The School of Games, Arts, Media, and Engineering (The GAME School), ASU  
+- 2021 – 2024 — Clinical Assistant Professor, Media Computing • School of Arts, Media and Engineering (AME), ASU  
 - 2018 – 2020 — Instructor, Electronic and Digital Audio • AME, ASU  
 - 2017 – 2018 — Faculty Associate • AME, ASU  
 
@@ -30,18 +30,18 @@ title: "Seth D. Thorn — Curriculum Vitae"
 - 2022 – present — Founder, Matter Squared LLC
 
 # Funding
-- 2026 — NSF AISL Supplement, Presidential Super Intelligence Challenge (PI), $59,082 — Glitch’n AI: Youth-Built Neuromorphic Circuits with the Glitch’n Neuron • supplement to [award 2432637](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)
+- 2026 — NSF Advancing Informal STEM Learning (AISL) Supplement, Presidential Super Intelligence Challenge (PI), $59,082 — Glitch’n AI: Youth-Built Neuromorphic Circuits with the Glitch’n Neuron • supplement to [award 2432637](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)
 - 2026 — Qualcomm Foundation (PI), $6,650 — Glitch'n
-- 2025 — ASU HIRBI Research Investment (PI), $8,000 — Glitch’n AI: From Musical Glitches to Hands-on Neural Computation for AI Literacy
-- 2024 — NSF AISL EAGER (PI 35%), $296,239 — [Youth-Led Community Learning: Enhancing Semiconductor Engagement through Musical Circuit Bending](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)  
+- 2025 — ASU Herberger Institute Research-Building Investment (HIRBI) Grant (PI), $8,000 — Glitch’n AI: From Musical Glitches to Hands-on Neural Computation for AI Literacy
+- 2024 — NSF AISL Early-Concept Grant for Exploratory Research (EAGER) (PI 35%), $296,239 — [Youth-Led Community Learning: Enhancing Semiconductor Engagement through Musical Circuit Bending](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)  
 - 2024 — Venture Devils Demo Day Grant, $2,375 • Matter Squared LLC  
 - 2024 — Les Paul Foundation (Co-PI), $2,242 — Inventing Possibilities with Musical Circuits  
 - 2024 — Hool Law Group Grant, $10,000 • Matter Squared LLC  
 - 2024 — Impact AZ Grant, $10,000 • Matter Squared LLC  
 - 2024 — Good Work Capital Fund Grant, $10,000 • Matter Squared LLC  
-- 2022 — ASU HIRBI Research Investment (PI), $10,000 — Reprogram and Remix the Violin with Active Shoulder Rests  
+- 2022 — ASU HIRBI Grant (PI), $10,000 — Reprogram and Remix the Violin with Active Shoulder Rests  
 - 2021 — NSF CS4All (Co-PI 25%), $998,712 — [Engaging Teachers and Neurodiverse Middle School Students in Tangible and Creative Computational Thinking Activities](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2122924)  
-- 2019 — ASU HIRBI Research Investment (PI), $4,500 — Real-time Computational Photographic Analysis of the Violin  
+- 2019 — ASU HIRBI Grant (PI), $4,500 — Real-time Computational Photographic Analysis of the Violin  
 
 # Awarded and Pending Patents
 - 2026 — Allowed U.S. Patent — *Acoustic Augmentation of Musical Instruments with an End-Pin* (Appl. No. 18/534,406; Publication No. US20240257788A1)  
@@ -62,9 +62,9 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2027 (forthcoming) — *Handbook of Slow, Organic and AI-Free Research* (P. Vannini, Ed.) • Routledge — Glitching, Circuit Bending, Arrhythmia, and ‘Data Interactions’ • M. Koro, S. Thorn & C. Reutlinger
 
 # Refereed Conference Publications (Long Papers)
-- 2026 — ICLS — [From Frustration to Creativity: Exploring how Neurodiversity Affirming Learning Contexts Transform Uncertainty into Strengths](https://www.researchgate.net/publication/410953833_From_Frustration_to_Creativity_Exploring_how_Neurodiversity_Affirming_Learning_Contexts_Transform_Uncertainty_into_Strengths) • B. Akinbadewa, C. Reutlinger, A. M. Vasquez & S. Thorn (PI) — NSF EAGER #2432637
-- 2025 — NIME — [Towards Neurodiverse Sensemaking: Pluralizing Agency in Wearable Music and Participatory Workshopping](https://nime.org/proceedings/2025/nime2025_30.pdf) • S. Thorn, A. Vasquez, C. Reutlinger, M. Pivovarova & M. Koro — *Highly Commended Paper (Best Paper Awards)*
-- 2025 — ICMC 50th Anniversary, Boston MA — [Coding Modular with Max/Gen: A Eurorack System for Violin Improvisation](https://www.researchgate.net/publication/391769871_Coding_Modular_with_MaxGen_A_Eurorack_System_for_Violin_Improvisation)  
+- 2026 — ICLS (International Conference of the Learning Sciences) — [From Frustration to Creativity: Exploring how Neurodiversity Affirming Learning Contexts Transform Uncertainty into Strengths](https://www.researchgate.net/publication/410953833_From_Frustration_to_Creativity_Exploring_how_Neurodiversity_Affirming_Learning_Contexts_Transform_Uncertainty_into_Strengths) • B. Akinbadewa, C. Reutlinger, A. M. Vasquez & S. Thorn (PI) — NSF EAGER #2432637
+- 2025 — NIME (New Interfaces for Musical Expression) — [Towards Neurodiverse Sensemaking: Pluralizing Agency in Wearable Music and Participatory Workshopping](https://nime.org/proceedings/2025/nime2025_30.pdf) • S. Thorn, A. Vasquez, C. Reutlinger, M. Pivovarova & M. Koro — *Highly Commended Paper (Best Paper Awards)*
+- 2025 — ICMC (International Computer Music Conference) 50th Anniversary, Boston MA — [Coding Modular with Max/Gen: A Eurorack System for Violin Improvisation](https://www.researchgate.net/publication/391769871_Coding_Modular_with_MaxGen_A_Eurorack_System_for_Violin_Improvisation)  
 - 2022 — NIME — [Decolonizing the Violin with Active Shoulder Rests](https://nime.org/proc/nime22_20/) • S. Thorn & B. Lahey  
 - 2020 — ACM Movement & Computing — [Processual and Experiential Design in Wearable Music Workshopping](https://doi.org/10.1145/3401956.3404235) • S. Thorn, H. Willcox, X.W. Sha  
 - 2019 — ACM Movement & Computing — [Instruments of Articulation: Signal Processing in Live Performance](https://doi.org/10.1145/3347122.3347133) • S. Thorn & X.W. Sha  
@@ -74,7 +74,7 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 # Refereed Conference Publications (Short Papers / Posters / Extended Abstracts)
 - 2025 — NIME (Music Track), Canberra, Australia — [Diffractive Constellations: A Modular System for Acoustic Violin Programmed in Max/Gen](http://nime.org/proceedings/2025/nime2025_music_9.pdf) • S. Thorn (Remote Performance)
 - 2025 — ACM Creativity & Cognition (Arts Track, Virtual / London) — [Diffractive Constellations: Activating Human-Machine Co-Creation in Violin Performance through Embedded Modular Coding](https://doi.org/10.1145/3698061.3726942)  
-- 2022 — IEEE RESPECT — Co-Design of Wearable Music Curriculum for Transversal Neurodiverse Computational Thinking • S. Thorn, T. Wells, A. Vasquez, D. Amiot, M. Koro & X.W. Sha  
+- 2022 — IEEE RESPECT (Conference on Research in Equitable and Sustained Participation in Engineering, Computing, and Technology) — Co-Design of Wearable Music Curriculum for Transversal Neurodiverse Computational Thinking • S. Thorn, T. Wells, A. Vasquez, D. Amiot, M. Koro & X.W. Sha  
 - 2021 — ACM Audio Mostly (*Best Poster Award*) — [Telematic Wearable Music: Remote Ensembles and Inclusive Embodied Education](https://www.researchgate.net/publication/353526127_Telematic_Wearable_Music_Remote_Ensembles_and_Inclusive_Embodied_Education)  
 - 2021 — XCOAX — Machinic Intersection: Not—Yet—Chaconne  
 - 2020 — ACM Movement & Computing — Hybrid Violin Performance: Model-Free, Abductive Experiment  
@@ -86,7 +86,7 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2019 — ACM Movement & Computing — [Co-constructing Events in Responsive Environments](https://www.academia.edu/72508098/Co_constructing_Events_in_Responsive_Environments_Co_constructing_Events_in_Responsive_Environments) • X.W. Sha, J. MacCallum, T. Nacarrato, T. Ingalls, G. Johnson, L. Hayes, E. Vasquez, C. Rawls, C. Ziegler, P. Weisman, S. Thorn, A. Kidane & B. Mechtley
 
 # Refereed Panels and Roundtables
-- 2026 — AERA Annual Meeting, Los Angeles, CA — Neurodiverse Spacetimemattering: Methodological Examples • C. Reutlinger, M. Koro, S. Thorn, M. Pivovarova, A. Vasquez & O. Herneddo *(Roundtable)*
+- 2026 — AERA (American Educational Research Association) Annual Meeting, Los Angeles, CA — Neurodiverse Spacetimemattering: Methodological Examples • C. Reutlinger, M. Koro, S. Thorn, M. Pivovarova, A. Vasquez & O. Herneddo *(Roundtable)*
 - 2026 — AERA Annual Meeting, Los Angeles, CA — Neurodivergent-affirmative teaching practices in the context of STEAM and beyond • C. Reutlinger, M. Pivovarova, M. Koro, S. Thorn, A. Vasquez, R. Stenson & D. Ripps *(Roundtable)*
 - 2023 — CUNY Neurodiversity Conference — [Neurodiversity as a Baseline in STEM Education Research](https://neurodiversitycenter.org/wp-content/uploads/cuny-neurodiversity-conference-2023-slides.pdf) • M. Koro, S. Thorn, D. Amiot, C. Arcos & A. Vasquez
 - 2022 — IEEE RESPECT (Panel) — [Partnerships Built for Equity: Neurodivergent Learners and the Use of CT](https://respect2022.stcbp.org/attendees/accepted-submissions/) • M. Koro, T. Wells, S. Thorn, D. Amiot, A. Vasquez & X.W. Sha
@@ -95,12 +95,12 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 - 2014 — *Qui Parle* (UC Berkeley) — Christoph Menke, [*The Aesthetic Possibility of the Work of Art*](https://read.dukeupress.edu/qui-parle/article-abstract/23/1/239/10275/The-Aesthetic-Possibility-of-the-Work-of-Art) ([JSTOR link](https://www.jstor.org/stable/10.5250/quiparle.23.1.0239))
 
 # Awards & Recognition
-- 2025 — NIME (New Interfaces for Musical Expression) — *Highly Commended Paper Award*  
+- 2025 — NIME — *Highly Commended Paper Award*  
   — “Towards Neurodiverse Sensemaking: Pluralizing Agency in Wearable Music and Participatory Workshopping” • S. Thorn, A. Vasquez, C. Reutlinger, M. Pivovarova & M. Koro
 - 2024 — Inaugural Teaching Innovation Award (Peer-Selected), School of Arts, Media and Engineering, ASU  
 - 2023 — Guthman Musical Instrument Competition, Finalist  
 - 2021 — ACM Audio Mostly, Best Poster Award  
-- 2020 — ISMIR First Prize (Music Performance Category)  
+- 2020 — ISMIR (International Society for Music Information Retrieval) First Prize (Music Performance Category)  
 - 2018 — Matera Intermedia Festival, Finalist  
 - 2018 — Guthman Musical Instrument Competition, Finalist  
 
@@ -111,12 +111,12 @@ Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assign
 # Selected Invited Talks and Presentations
 - 2024 — Fulton Engineering Lab to Launch ASU • Tech Startup Pitch (Matter Squared LLC)  
 - 2023 — New Economy Initiative ASU: Human Performance • Tech Startup Pitch (Matter Squared LLC)  
-- 2022 — Metaware Seminar Series (ASU Fashion, MIT Media Lab, NTU) — Wearable Music and Transacoustic Violins  
+- 2022 — Metaware Seminar Series (ASU Fashion, MIT Media Lab, Nanyang Technological University, Singapore) — Wearable Music and Transacoustic Violins  
 - 2021 — Cornish College of the Arts (Ableton Sponsorship) — Violin HCI with Ableton and Max  
 - 2021 — XCOAX • Artist Roundtable  
 - 2019 — NYC Electroacoustic Improvisation Summit • Artist Roundtable  
 - 2018 — Digital Culture Speaker Series, ASU • Artist Talk  
-- 2018 — SPLICE Festival, WMU Kalamazoo • Artist Talk  
+- 2018 — SPLICE Festival, Western Michigan University, Kalamazoo • Artist Talk  
 
 # Selected Performances
 - 2025 — NIME, Canberra + Virtual, [Diffractive Constellations: A Modular System for Acoustic Violin
@@ -132,7 +132,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2019 — NYC Electroacoustic Improvisation Summit  
 - 2018 — NYC Electroacoustic Music Festival  
 - 2018 — NIME • Blacksburg  
-- 2018 — SPLICE Festival • WMU, Kalamazoo  
+- 2018 — SPLICE Festival • Western Michigan University, Kalamazoo  
 
 # Media / Press / Reviews
 
@@ -189,7 +189,7 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2023 — [ASU News — “ASU Student Combines Passions for Performance and Technology”](https://news.asu.edu/20230420-asu-student-combines-passions-performance-and-technology) — Apr 20, 2023  
 - 2019 — *Arizona Republic* — “ASU President Michael Crow: innovator and disruptor”  
 - 2018 — [ASU News — “ASU Musicians Showcase Creativity in Electronic Music”](https://usenate.asu.edu/asu-musicians-showcase-creativity-electronic-music) — Jan 18, 2018  
-- 2018 — *HIDA Disrupt Magazine 1* — “Digital Culture,” Arizona State University
+- 2018 — *HIDA Disrupt Magazine 1* (Herberger Institute for Design and the Arts) — “Digital Culture,” Arizona State University
 
 ## Scholarly Media for the Public
 - 2025 — [ASU News — “How art and technology attracted this Minnesota artist to ASU”](https://news.asu.edu/20250415-how-art-and-technology-attracted-minnesota-artist-asu)  
@@ -215,15 +215,15 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2020 — *The Art of Digital Orchestration* — Taylor & Francis
 
 # Program Committees
-- 2026 - Program Committee Member, ICMC (International Computer Music Conference)
+- 2026 - Program Committee Member, ICMC
 - 2026 — Program Committee Member, IEEE IS2 (International Symposium on the Internet of Sounds)  
-- 2025 — Program Committee Member, IEEE IS2 (International Symposium on the Internet of Sounds)  
+- 2025 — Program Committee Member, IEEE IS2  
 - 2024 — Program Committee Member, IEEE IS2 (recognized as IEEE conf in 2024)  
 - 2023 — Program Committee Member, IS2  
 
 # Academic Service (Internal)
 - 2024 – present — ASU Herberger Institute Graduate Curriculum Committee  
-- 2023 – present — Edson E+I Unit Entrepreneurship Liaison  
+- 2023 – present — Unit Entrepreneurship Liaison, Edson Entrepreneurship + Innovation Institute  
   - Represented the School of Music, Dance and Theatre in cross-disciplinary entrepreneurship initiatives, including [Donuts and Entrepreneurship](https://entrepreneurship.asu.edu/events/2024/04/donuts-and-entrepreneurship/) (Apr 26, 2024)  
 - 2022 – 2025 — ASU Herberger Institute Research Committee  
 - 2021 – 2024 — Research Council, Herberger Institute (Rep., AME)  
@@ -236,16 +236,16 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 # Paper and Grant Reviewer
 - 2026 — *Frontiers in Psychology*, Theoretical and Philosophical Psychology section — Frontiers
 - 2026 - *Journal of New Music Research* — Taylor & Francis
-- 2026 — NIME (New Interfaces for Musical Expression)
-- 2026 — ICMC (International Computer Music Conference)
-- 2026 — IEEE IS2 (International Symposium on the Internet of Sounds)   
+- 2026 — NIME
+- 2026 — ICMC
+- 2026 — IEEE IS2   
 - 2025 — CHI 2026 Papers Track — *ACM Conference on Human Factors in Computing Systems*  
-- 2025 — IEEE IS2 2025 Papers Track — *International Symposium on the Internet of Sounds* (IEEE)  
+- 2025 — IEEE IS2 2025 Papers Track  
 - 2024 — Book Reviewer — *MIT Press, New Media Series*  
 - 2024 — *Journal of New Music Research* — Taylor & Francis  
-- 2024 — IEEE IS2 2024 Papers Track — *Program Committee, International Symposium on the Internet of Sounds* (IEEE)  
+- 2024 — IEEE IS2 2024 Papers Track — Program Committee  
 - 2023 — ACM TEI 2024 Papers Track — *Tangible, Embedded, and Embodied Interaction* (ACM)  
-- 2023 — IS2 2023 — *International Symposium on the Internet of Sounds* (IEEE)  
+- 2023 — IS2 2023  
 - 2023 — Einstein Foundation — *Berlin*  
 - 2022 — ACM MOCO 2023 Papers Track — *Movement and Computing Conference* (ACM)
 
@@ -268,8 +268,8 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2025 — Honors Thesis Director: Kylie Stenke (Computer Science)
 - 2024 — PhD Chair: Shomit Barura  
 - 2024 — Project Advisor: Cody Carter (America’s Got Talent Preparation Project)  
-- 2023 — DMA Co-Chair: Julian Nguyen (with Jonathan Swartz)  
-- 2023 — NSF REU Mentor: Leah Donnelly  
+- 2023 — DMA (Doctor of Musical Arts) Co-Chair: Julian Nguyen (with Jonathan Swartz)  
+- 2023 — NSF Research Experiences for Undergraduates (REU) Mentor: Leah Donnelly  
 - 2022 — Project Advisor: Emma Murphy (Phoenix Children’s Hospital Fundraiser)  
 - 2022 — NSF REU Mentor: Ethan Lee  
 - 2022 — Master’s Project Chair: Cole Mcleod  
