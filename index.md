@@ -49,7 +49,7 @@ Inventor: Seth D. Thorn • Filed Dec 8, 2023 • Notice of Allowance Aug 3, 202
 - 2024 — U.S. Patent Application — [*Active Violin Shoulder Rests*](https://patents.justia.com/patent/20240414461) (Publication No. US20240414461A1)  
 Inventor: Seth D. Thorn et al. • Filed Aug 19, 2024 • Published Dec 12, 2024 • Assignee: Arizona Board of Regents on behalf of Arizona State University
 - 2022 — Issued U.S. Patent — [*Shoulder Rest with Haptic Feedback*](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11508342) (U.S. Patent No. 11,508,342 B2)  
-Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Assignee: Arizona Board of Regents on behalf of Arizona State University
+Inventor: Seth D. Thorn • Filed Jun 9, 2020 • Issued Nov 22, 2022 • Certificate of Correction issued Aug 1, 2023 • Assignee: Arizona Board of Regents on behalf of Arizona State University
 
 # Refereed Journal Articles
 - 2026 — *Computer Science Education* • Taylor & Francis — [Neurodiverse spacetimemattering in a summer camp among neurodivergent youth: a mixed-methods study](https://doi.org/10.1080/08993408.2026.2728966) • C. Reutlinger, M. Koro, M. Pivovarova, A. Vasquez, O. Herneddo & S. Thorn
