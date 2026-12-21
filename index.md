@@ -30,17 +30,20 @@ title: "Seth D. Thorn — Curriculum Vitae"
 - 2022 – present — Founder, Matter Squared LLC
 
 # Funding
+## Federal
 - 2026 — NSF Advancing Informal STEM Learning (AISL) Supplement, Presidential Super Intelligence Challenge (PI), $59,082 — Glitch’n AI: Youth-Built Neuromorphic Circuits with the Glitch’n Neuron • supplement to [award 2432637](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)
+- 2024 — NSF AISL Early-Concept Grant for Exploratory Research (EAGER) (PI 35%), $296,239 — [Youth-Led Community Learning: Enhancing Semiconductor Engagement through Musical Circuit Bending](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)  
+- 2021 — NSF CS4All (Co-PI 25%), $998,712 — [Engaging Teachers and Neurodiverse Middle School Students in Tangible and Creative Computational Thinking Activities](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2122924)  
+
+## Foundation, University, and Other
 - 2026 — Qualcomm Foundation (PI), $6,650 — Glitch'n
 - 2025 — ASU Herberger Institute Research-Building Investment (HIRBI) Grant (PI), $8,000 — Glitch’n AI: From Musical Glitches to Hands-on Neural Computation for AI Literacy
-- 2024 — NSF AISL Early-Concept Grant for Exploratory Research (EAGER) (PI 35%), $296,239 — [Youth-Led Community Learning: Enhancing Semiconductor Engagement through Musical Circuit Bending](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637)  
 - 2024 — Venture Devils Demo Day Grant, $2,375 • Matter Squared LLC  
 - 2024 — Les Paul Foundation (Co-PI), $2,242 — Inventing Possibilities with Musical Circuits  
 - 2024 — Hool Law Group Grant, $10,000 • Matter Squared LLC  
 - 2024 — Impact AZ Grant, $10,000 • Matter Squared LLC  
 - 2024 — Good Work Capital Fund Grant, $10,000 • Matter Squared LLC  
 - 2022 — ASU HIRBI Grant (PI), $10,000 — Reprogram and Remix the Violin with Active Shoulder Rests  
-- 2021 — NSF CS4All (Co-PI 25%), $998,712 — [Engaging Teachers and Neurodiverse Middle School Students in Tangible and Creative Computational Thinking Activities](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2122924)  
 - 2019 — ASU HIRBI Grant (PI), $4,500 — Real-time Computational Photographic Analysis of the Violin  
 
 # Awarded and Pending Patents
@@ -192,13 +195,12 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 - 2018 — *HIDA Disrupt Magazine 1* (Herberger Institute for Design and the Arts) — “Digital Culture,” Arizona State University
 
 ## Scholarly Media for the Public
-- 2025 — [ASU News — “How art and technology attracted this Minnesota artist to ASU”](https://news.asu.edu/20250415-how-art-and-technology-attracted-minnesota-artist-asu)  
 - 2024 — ASU Learning Sparks — [Reconsidering the Fundamentals of How We Learn Music](https://sparks.learning.asu.edu/videos/reconsidering-the-fundamentals-of-how-we-learn-music)  
 - 2024 — ASU Learning Sparks — [Symmetrizing Action and Perception](https://sparks.learning.asu.edu/videos/symmetrizing-action-and-perception)  
 - 2024 — ASU Learning Sparks — [Disruptive Technologies in the Context of Music Education](https://sparks.learning.asu.edu/videos/disruptive-technologies-in-the-context-of-music-education)  
 - 2024 — ASU Learning Sparks — [Wearable Music](https://sparks.learning.asu.edu/videos/wearable-music)
 
-## Media / Press / Reviews — Featured Product Coverage
+## Product Coverage
 - 2026 — *The Strad* (UK) — the leading international magazine for string players, teachers, and makers — "Feel the Beat," Featured Product coverage of the ASR shoulder rest (Matter Squared LLC), New Products section, August issue
 
 ## Product Showcases & Exhibitions
@@ -206,7 +208,6 @@ Programmed in Max/Gen](https://nime2025.org/assets/preprints/nime2025_music_prep
 
 ## External Features
 - 2026 — [CDM / Create Digital Music (Berlin) — “A $5 modular drum circuit, a free online course, and how it grows into more”](https://cdm.link/glitch-n-free-online/) • Peter Kirn, Aug 21, 2026 — Feature on Glitch’n, the CTRL community-educator cohort, and NSF-supported pathways into semiconductor and computing careers
-- 2025 — [Igloo Magazine — *Best of 2025*](https://igloomag.com/features/best-of-2025)  
 - 2023 — *Electronic Sound Magazine* (UK), Issue 100  
 - 2023 — [Immersive Violin Interview — KJZZ / NPR](https://kjzz.org/content/immersive-violin-interview)  
 - 2023 — [Wearable Music Interview — KJZZ / NPR](https://kjzz.org/content/wearable-music-interview)
