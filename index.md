@@ -47,7 +47,7 @@ title: "Seth D. Thorn — Curriculum Vitae"
 - 2019 — ASU HIRBI Grant (PI), $4,500 — Real-time Computational Photographic Analysis of the Violin  
 
 # Awarded and Pending Patents
-- 2026 — Issued U.S. Patent — [*Acoustic Augmentation of Musical Instruments with an End-Pin*](https://patents.justia.com/patent/20240257788) (U.S. Patent No. 12,839,987)  
+- 2026 — Issued U.S. Patent — [*Acoustic Augmentation of Musical Instruments with an End-Pin*](https://patents.google.com/patent/US12839987B2/en) (U.S. Patent No. 12,839,987 B2)  
 Inventor: Seth D. Thorn • Filed Dec 8, 2023 • Issued Dec 22, 2026 • Assignee: Arizona Board of Regents on behalf of Arizona State University
 - 2024 — U.S. Patent Application — [*Active Violin Shoulder Rests*](https://patents.justia.com/patent/20240414461) (Publication No. US20240414461A1)  
 Inventor: Seth D. Thorn et al. • Filed Aug 19, 2024 • Published Dec 12, 2024 • Assignee: Arizona Board of Regents on behalf of Arizona State University
